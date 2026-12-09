@@ -72,7 +72,8 @@ export default async function FooterSakura({ updated, items }: { updated: string
               Now updated <time dateTime={updated}>{updated}</time>
             </Link>
           </>
-        )}
+        )}{" "}
+        <span aria-hidden="true">·</span> <Link href="/privacy">Privacy</Link>
       </p>
     </footer>
   );

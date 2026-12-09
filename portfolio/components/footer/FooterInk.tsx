@@ -29,7 +29,11 @@ export default async function FooterInk({ updated }: { updated: string | null; i
                 Now updated <time dateTime={updated}>{updated}</time>
               </Link>
             </>
-          )}
+          )}{" "}
+          <span aria-hidden="true">·</span>{" "}
+          <Link href="/privacy" className="footer-link">
+            Privacy
+          </Link>
         </p>
         <ul aria-label="Elsewhere">
           {links.map((l) => (
